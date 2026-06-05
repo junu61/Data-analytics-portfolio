@@ -1,0 +1,20 @@
+# Exclude all Excel, Power BI, and data files
+*.xlsx
+*.csv
+*.pbix
+
+# But track .gitignore, README, and Python scripts if any
+!.gitignore
+!README.md
+!*.py
+
+# Also ignore the project sub-folders
+/Excel project/
+/Power Bi project/
+
+# Exclude common OS junk files
+.DS_Store
+Thumbs.db
+
+# Exclude VS Code settings
+.vscode/
