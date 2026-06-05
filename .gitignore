@@ -13,7 +13,7 @@
 /Power Bi project/
 
 # Exclude common OS junk files
-.DS_Store
+.DS_Storegit commit -m "Initial commit: add README and .gitignore"
 Thumbs.db
 
 # Exclude VS Code settings
