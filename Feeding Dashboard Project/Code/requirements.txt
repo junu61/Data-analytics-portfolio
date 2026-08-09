@@ -1,0 +1,7 @@
+customtkinter
+tk
+pandas
+joblib
+scikit-learn
+matplotlib
+reportlab
