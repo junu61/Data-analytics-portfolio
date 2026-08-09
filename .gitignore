@@ -3,17 +3,20 @@
 *.csv
 *.pbix
 
-# But track .gitignore, README, and Python scripts if any
-!.gitignore
-!README.md
-!*.py
-
-# Also ignore the project sub-folders
+# Exclude the entire Excel project folder (but keep Horizon Cinema)
 /Excel project/
+
+# Exclude the entire Power BI project folder
 /Power Bi project/
 
+# BUT allow the Horizon Cinema folder
+!Horizon Cinema*/
+
+# Track specific files in Horizon Cinema
+!Horizon Cinema*/**/*
+
 # Exclude common OS junk files
-.DS_Storegit commit -m "Initial commit: add README and .gitignore"
+.DS_Store
 Thumbs.db
 
 # Exclude VS Code settings
