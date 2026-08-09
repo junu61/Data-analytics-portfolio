@@ -10,7 +10,7 @@ from streamlit_option_menu import option_menu   #  new import
 # -----------------------------
 # Constants
 # -----------------------------
-API_KEY = "AIzaSyCvZEmmIdmtoXmwWj-XZZPYtZgOOS5f9ik"
+API_KEY = "lighthouse api"
 PAGESPEED_ENDPOINT = "https://www.googleapis.com/pagespeedonline/v5/runPagespeed"
 
 # -----------------------------
