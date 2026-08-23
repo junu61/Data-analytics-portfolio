@@ -4,10 +4,13 @@
 *.pbix
 
 # Exclude the entire Excel project folder (but keep Horizon Cinema)
-/Excel project/
+!Excel project/
 
 # Exclude the entire Power BI project folder
-/Power Bi project/
+!Power Bi project/
+
+# Exclude Bristol project folder
+/Bristol-Regional-Food-Network-Project/
 
 # BUT allow the Horizon Cinema folder
 !Horizon Cinema*/
