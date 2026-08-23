@@ -1,172 +1,110 @@
 # Junu Rupakheti – Data Analytics Portfolio
 
-Welcome to my Data Analytics Portfolio.
+Hi, I'm Junu. I recently graduated with a BSc (Hons) Computer Science from the University of the West of England and I'm looking to start my career in data analytics.
 
-I am about graduate on BSc Computer Science with an interest in data analytics, business intelligence, and data visualisation. This repository showcases projects completed using Excel and Power BI, demonstrating skills in data cleaning, transformation, dashboard development, and business analysis.
+This portfolio includes projects I built during my studies using Excel, Power BI, Python and SQL. Each one was a chance to work with real or realistic data and figure out how to clean it, analyse it and present it in a way that's actually useful.
 
 ---
 
-##  Projects Overview
+## Projects
 
-| Project                               | Tool     | Focus                                                                             |
-| ------------------------------------- | -------- | --------------------------------------------------------------------------------- |
-| Hospital Laboratory Quality Dashboard | Excel    | Healthcare data cleaning, analysis, and dashboard development                     |
-| Sales & Profit Performance Dashboard  | Power BI | Business intelligence dashboard for sales, profitability, and product performance |
+| Project | Tools | What it covers |
+|---|---|---|
+| Hospital Laboratory Quality Dashboard | Excel, Power Query | Data cleaning, anomaly detection, healthcare reporting |
+| Sales & Profit Performance Dashboard | Power BI, DAX | Sales analysis, profitability, BI dashboard |
+| Accessibility Evaluation Dashboard | Python, Streamlit, SQL, MySQL | Data pipeline, validation, interactive dashboard |
 
 ---
 
 ## 1. Hospital Laboratory Quality Dashboard (Excel)
 
-### Project Objective
+This was one of my favourite projects to work on. I was given a messy dataset of 1,500+ lab test records from three hospitals and had to clean it up before I could do any analysis.
 
-Analyse laboratory test results from three hospitals (A, B, and C) across Cholesterol, Glucose, and HbA1c test categories to identify:
+The raw data had inconsistent test names (things like "Fasting Glucose", "Blood Sugar" and "Glucose" all meaning the same thing), mixed units and dates in different formats. I sorted all of that out using Power Query, then applied medical thresholds to flag abnormal results.
 
-- Hospitals with the highest abnormal test rates
-- Trends in abnormal results over time
-- Performance differences across test categories
+**What I built:**
+- A heatmap to show which hospitals had the highest abnormal rates at a glance
+- A monthly trend chart to spot patterns over time
+- A KPI summary showing overall abnormal rates by hospital and test category
 
-### Tools & Techniques
+**What I found:**
+- Hospital A had the highest abnormal rates across all three test types
+- HbA1c was the most frequently abnormal test overall
+- There were noticeable peaks in November and February which could suggest seasonal factors
 
-- Microsoft Excel
-- Power Query
-- Pivot Tables
-- Pivot Charts
-- Conditional Formatting
-- Data Cleaning & Transformation
-- Dashboard Design
+### Hospital Laboratory Quality Excel Dashboard Screenshot
 
-### Key Features
+![Excel Dashboard](./Excel%20project/Hospital_Laboratory_Quality_Dashboard.png)
+ 
+ 
 
-- KPI dashboard summarising abnormal test rates
-- Hospital performance comparison
-- Heatmap visualisation using conditional formatting
-- Monthly abnormal vs normal trend analysis
-- Interactive filtering using slicers
-
-### Key Insights
-
-- Hospital A recorded the highest abnormal rates across all test categories.
-- HbA1c showed the highest abnormal rates among the analysed tests.
-- Abnormal rates varied significantly between hospitals and categories.
-- Trend analysis revealed abnormal result peaks in November 2024, February 2025, and June 2025, followed by a decline in 2026.
-
-### Skills Demonstrated
-
-- Data Cleaning
-- Data Transformation
-- Data Validation
-- Power Query
-- Pivot Tables
-- Dashboard Development
-- KPI Reporting
-- Data Visualisation
-- Business Analysis
-
-[Excel Workbook](./Excel%20project/multi_hospital_lab_result_Dashboard.xlsx)
-
-[Sample Data CSV](./Excel%20project/multi_hospital_lab_results.csv)
+[Excel Workbook](./Excel%20project/multi_hospital_lab_result_Dashboard.xlsx) | [Sample Data](./Excel%20project/multi_hospital_lab_results.csv)
 
 ---
 
 ## 2. Sales & Profit Performance Dashboard (Power BI)
 
-### Project Objective
+For this one I used the Superstore dataset to build a two-page Power BI dashboard that looks at sales performance, profitability and where the business is losing money.
 
-Develop an interactive business intelligence dashboard using the Superstore dataset to analyse sales performance, profitability, customer segments, product categories, and geographic trends.
+I created DAX measures for things like Profit Ratio and Median Sales, then used quadrant analysis to split products into categories — high sales/high profit, high sales/low profit and so on. That made it much easier to see which products were actually causing problems.
 
-### Tools & Techniques
+**What I built:**
+- KPI cards for total sales, profit and profit ratio
+- A scatter plot with quadrant lines to analyse product performance
+- A geographic map showing sales and profit by US state
+- Monthly trend lines and interactive slicers across both pages
 
-- Power BI Desktop
-- Power Query (data type conversion, date formatting)
-- DAX
-- Data Modelling
-- Interactive Dashboards
-- Data Visualisation
+**What I found:**
+- Three sub-categories (Tables, Bookcases, Supplies) were making a loss
+- High discounts were strongly linked to negative profit
+- The West region performed best; Central had the highest discounts but not the highest sales
 
-### Key Features
+### Supermarket Sales Analysis Powerbi Dashboard Screenshots
 
-- KPI cards for Sales, Profit, and Profit Ratio
-- Monthly Sales & Profit trend analysis
-- Geographic sales performance mapping
-- Customer segment analysis
-- Discount impact on profitability
-- Identification of loss‑making products
-- Interactive slicers and cross‑page filtering
 
-### Key Insights
+<p>
+  <img src="./Power%20Bi%20project/Supermarket_Sales_Analysis_Main_Dashboard.png" width="48%"/>
+  <img src="./Power%20Bi%20project/Supermarket_Sales_Analysis_Dashboard.png" width="48%"/>
+</p>
 
-- **Three sub‑categories (Tables, Bookcases, Supplies) are loss‑making (negative profit).**
-  - **Supplies** **-** low sales, small loss - **recommend discontinuation**.
-  - **Tables** **-** high sales but high discount (26%) driving losses **-** **reduce discount** to improve profitability.
-  - **Bookcases** - moderate sales and discount (21%) - **review cost structure** (supplier, shipping) before deciding to remove or reposition.
-- High discount (>30%) is frequently associated with negative profit → **high‑discount traps**.
-- Sales show a strong upward trend from **2014 to 2017**, with seasonal **peaks in November–December** followed by a typical **January slowdown**. Profit follows a similar pattern but with more volatility.
-- **Regional performance (all regions profitable):**  
-  - **West** leads in both sales and profit.  
-  - **Central** has the **highest total discount ($558)** but only third‑highest sales – review discount policies to improve profitability.  
-  - **South** has the lowest sales but profit is higher than Central – a niche market worth maintaining.
-### Skills Demonstrated
 
-- DAX Measures
-- Data Modelling
-- Power Query
-- Dashboard Design
-- Business Intelligence
-- KPI Development
-- Interactive Reporting
-- Data Visualisation
 
- 
- ### [Power BI File](./Power%20Bi%20project/Superstore.pbix) 
- ### [Sample Data CSV](./Power%20Bi%20project/Sample%20-%20Superstore.csv)
----
-
-##  Technical Skills Summary
-
-### Data Analytics
-
-- Data Cleaning
-- Data Transformation
-- Data Validation
-- Exploratory Data Analysis
-- KPI Development
-
-### Visualisation & Reporting
-
-- Excel Dashboards
-- Power BI Dashboards
-- Pivot Tables
-- Pivot Charts
-- Interactive Reporting
-- Data Storytelling
-
-### Technical Tools
-
-- Microsoft Excel
-- Power Query
-- Power BI
-- DAX
+[Power BI File](./Power%20Bi%20project/Superstore.pbix) | [Sample Data](./Power%20Bi%20project/Sample%20-%20Superstore.csv)
 
 ---
 
-##  Upcoming Project
+## 3. Accessibility Evaluation Dashboard (Python + SQL + Streamlit)
 
-### SQL + Power BI Analytics Project (In Progress)
+This was my final year project. The idea was to build a tool that could automatically check how accessible university websites are and track that over time.
 
-Planned features:
+I used the Lighthouse API to pull accessibility scores, loaded the data into a MySQL database I designed from scratch, and built a Streamlit dashboard so anyone could explore the results without touching the data directly.
 
-- SQL data extraction and transformation
-- Data cleaning and preparation
-- KPI reporting
-- Interactive Power BI dashboard
-- End‑to‑end analytics workflow
+**What I built:**
+- A normalised MySQL database (3NF) to store and query audit results
+- A data pipeline from the Lighthouse API into the database
+- Data validation to make sure the scores coming in were clean and consistent
+- An interactive Streamlit dashboard to compare websites and spot compliance gaps
+
+This one taught me a lot about building something end-to-end — from raw API data all the way through to a working dashboard someone else can use.
+
+### Accessibility Dashbaord Screenshot 
+
+![Accessibility Dashboard](./Accessibility%20Dashboard%20project/Accessibility_Dashboard.png)
+
+[university data](./Accessibility%20Dashboard%20project/universities.csv) | [Sample Data](./Accessibility%20Dashboard%20project/universities_full_scores.csv)
+
+
+
 
 ---
 
-##  Contact
+## What I'm working on next
 
-- **GitHub:** https://github.com/junu61/Data-analytics-portfolio.git
+I'm currently building a SQL + Power BI project that pulls data using SQL queries, cleans and transforms it, and connects it to a Power BI dashboard. The goal is to practise a full end-to-end analytics workflow.
+
+---
+
+## Get in touch
+
 - **Email:** rupakhetijunu@gmail.com
-
----
-
+- **LinkedIn:** [linkedin.com/in/junu-rupakheti-861a36372](https://linkedin.com/in/junu-rupakheti-861a36372)
