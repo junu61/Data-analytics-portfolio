@@ -89,7 +89,7 @@ This one taught me a lot about building something end-to-end — from raw API da
 
 ### Accessibility Dashbaord Screenshot 
 
-![Accessibility Dashboard](./Accessibility%20Dashboard%20project/Accessibility_Dashboard.png)
+![Accessibility Dashboard](./Accessibility%20Dashboard%20Project/Accessibility_Dashboard.png)
 
 [university data](./Accessibility%20Dashboard%20project/universities.csv) | [Sample Data](./Accessibility%20Dashboard%20project/universities_full_scores.csv)
 
