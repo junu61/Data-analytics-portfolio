@@ -10,27 +10,35 @@ This portfolio includes projects I built during my studies using Excel, Power BI
 
 | Project | Tools | What it covers |
 |---|---|---|
-| Hospital Laboratory Quality Dashboard | Excel, Power Query | Data cleaning, anomaly detection, healthcare reporting |
+| Hospital Laboratory Test Results  Dashboard | Excel,PivotTables, formulas  | Data cleaning, anomaly detection, healthcare reporting |
 | Sales & Profit Performance Dashboard | Power BI, DAX | Sales analysis, profitability, BI dashboard |
 | Accessibility Evaluation Dashboard | Python, Streamlit, SQL, MySQL | Data pipeline, validation, interactive dashboard |
 
 ---
 
-## 1. Hospital Laboratory Quality Dashboard (Excel)
+## 1. Hospital Laboratory Test Results Dashboard (Excel) 
 
-This was one of my favourite projects to work on. I was given a messy dataset of 1,500+ lab test records from three hospitals and had to clean it up before I could do any analysis.
+This project involved cleaning and analysing laboratory test data from three hospitals, covering Cholesterol, Glucose and HbA1c results. The original dataset contained 1,500 records, with inconsistent test names, mixed measurement units and mixed text and date values in the collection date column.
 
-The raw data had inconsistent test names (things like "Fasting Glucose", "Blood Sugar" and "Glucose" all meaning the same thing), mixed units and dates in different formats. I sorted all of that out using Power Query, then applied medical thresholds to flag abnormal results.
+I used Excel formulas and Excel formulas and PivotTables to clean and standardise the data before carrying out the analysis.
 
-**What I built:**
-- A heatmap to show which hospitals had the highest abnormal rates at a glance
-- A monthly trend chart to spot patterns over time
-- A KPI summary showing overall abnormal rates by hospital and test category
+**What I did:**
 
-**What I found:**
-- Hospital A had the highest abnormal rates across all three test types
-- HbA1c was the most frequently abnormal test overall
-- There were noticeable peaks in November and February which could suggest seasonal factors
+- Cleaned and validated test names, measurement values and date formats.
+- Standardised Glucose and Cholesterol measurements from mg/dL to mmol/L.
+- Applied project-defined thresholds to classify results as In range or Out of range.
+- Used PivotTables to calculate and compare out-of-range percentages across hospitals and test categories.
+- Built an interactive Excel dashboard with KPI summaries, grouped bar charts, a heatmap, monthly trend charts and date filters.
+
+**Key findings:**
+
+- Retained 1,392 valid test records from the original 1,500 records, representing 729 distinct patient IDs.
+- Hospital A recorded the highest overall out-of-range rate at 77.36%.
+- HbA1c had the highest out-of-range rate by test category at 78.66%, followed by Glucose at 77.78%.
+- Cholesterol recorded the lowest out-of-range rate at 61.73%.
+
+**Methodology note:** Results were classified using project-defined upper thresholds: Glucose above 5.5 mmol/L, Cholesterol above 5.2 mmol/L and HbA1c above 5.7%. These thresholds were used for analytical classification and should not be interpreted as clinically validated reference ranges or medical diagnoses.
+
 
 ### Hospital Laboratory Quality Excel Dashboard Screenshot
 
@@ -59,7 +67,7 @@ I created DAX measures for things like Profit Ratio and Median Sales, then used 
 - High discounts were strongly linked to negative profit
 - The West region performed best; Central had the highest discounts but not the highest sales
 
-### Supermarket Sales Analysis Powerbi Dashboard Screenshots
+### Sales & Profit Power BI Dashboard Screenshots
 
 
 <p>
@@ -87,7 +95,7 @@ I used the Lighthouse API to pull accessibility scores, loaded the data into a M
 
 This one taught me a lot about building something end-to-end — from raw API data all the way through to a working dashboard someone else can use.
 
-### Accessibility Dashbaord Screenshot 
+### Accessibility Dashboard Screenshot 
 
 ![Accessibility Dashboard](./Accessibility%20Dashboard%20Project/Accessibility_Dashboard.png)
 
